@@ -1,0 +1,53 @@
+# Student Information and Attendance Manager
+
+class Student:
+    
+
+    def __init__(self, student_id, name, email, phone, department):
+        self.student_id = student_id
+        self.name = name
+        self.email = email
+        self.phone = phone
+        self.department = department
+
+
+class Course:
+    
+
+    def __init__(self, course_id, course_name, duration, department):
+        self.course_id = course_id
+        self.course_name = course_name
+        self.duration = duration
+        self.department = department
+
+
+class Enrollment:
+    
+
+    def __init__(self, enrollment_id, student_id, course_id, enrollment_date):
+        self.enrollment_id = enrollment_id
+        self.student_id = student_id
+        self.course_id = course_id
+        self.enrollment_date = enrollment_date
+
+
+class Attendance:
+    
+
+    def __init__(self, attendance_id, student_id, course_id, date, status):
+        self.attendance_id = attendance_id
+        self.student_id = student_id
+        self.course_id = course_id
+        self.date = date
+        self.status = status
+
+
+class Grade:
+    
+
+    def __init__(self, grade_id, student_id, course_id, marks, grade):
+        self.grade_id = grade_id
+        self.student_id = student_id
+        self.course_id = course_id
+        self.marks = marks
+        self.grade = grade
