@@ -1,13 +1,3 @@
-
-"""
-models.py
-
-Purpose:
-Defines the main domain models for the
-Student Information and Attendance Manager.
-"""
-
-
 def validate_required(value, field_name):
     """Check that a required value is not empty."""
 
